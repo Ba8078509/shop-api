@@ -1,0 +1,19 @@
+## Visual Studio
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Docker
+.docker/
+
+## Secrets
+appsettings.Production.json
+appsettings.local.json
+.vs/
