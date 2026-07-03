@@ -18,7 +18,7 @@ services:
       dockerfile: src/Shop.Api/Dockerfile
     container_name: shop_api
     ports:
-      - "5000:80"
+      - "5000:8080"
     depends_on:
       - db
     environment:
